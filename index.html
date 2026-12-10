@@ -223,6 +223,56 @@
             border: 1px solid var(--border-color);
         }
 
+        .course-accordions {
+            margin-top: 30px;
+        }
+
+        .course-accordion {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            margin-bottom: 15px;
+            background: var(--white);
+        }
+
+        .course-accordion summary {
+            font-weight: bold;
+            padding: 15px;
+            cursor: pointer;
+        }
+
+        .course-accordion-content {
+            padding: 15px;
+        }
+
+        .leader-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+  margin-bottom: 40px;
+}
+
+.leader-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.leader-info {
+  position: static;
+}
+
+.leader-info h3 {
+  margin-top: 0;
+}
+
+/* Stack vertically on mobile screens */
+@media (max-width: 768px) {
+  .leader-card {
+    grid-template-columns: 1fr;
+  }
+}
+
         .multimedia-links, .course-flyers {
             list-style: none;
             padding: 0;
@@ -444,11 +494,11 @@
         <div class="container">
             <h2>LEADERSHIP</h2>
             <!-- Clean Team Grid Section -->
-        <div class="team-grid">
-            <!-- Row 1 Placeholder Grid Items -->
-            <div class="team-member"><img src="Full Measure Leadership PHOTOS folder/jeff-head-shot-1020x1536.jpg" alt="Team Member"></div>
-        </div>
-            <div class="leader-bio">
+        <div class="leader-row">
+            <div class="leader-photo">
+                <img src="Full Measure Leadership PHOTOS folder/jeff-head-shot-1020x1536.jpg" alt="Jeffrey Utsch">
+            </div>
+                <div class="leader-bio">
                 <h3>Jeffrey Utsch</h3>
                 <p>Senior Faculty Lead Instructor at the Leadership and Freedom Center in Gettysburg, Pennsylvania, where he teaches leadership lessons learned from the battle and forging trusted teams and leaders. Jeff also teaches professional development and leading with a purpose courses to law enforcement, military and other agencies around the country. Jeff believes “Freedom is Not a Spectator Sport” and the more we understand our shared history the better we will govern ourselves. He has 32 years experience as President and CEO of a small company and 30 years’ experience as a Tactical Swim Instructor to Naval Special Warfare and other U.S. military personnel. Jeff was an NCAA-All American Swimmer and Captain of the University of Arizona Swim Team where he also earned a degree in Aerospace Engineering. He currently serves on the Board of the SEAL Veterans Foundation. <a href="https://www.jeffutsch.com/" target="_blank">JeffUtsch.com</a></p>
                 <h3>JEFF UTSCH MULTIMEDIA</h3>
@@ -458,8 +508,13 @@
                     <li><a href="https://prattpodcasting.com/episodes/american-exceptionalism-is-back-video">PODCAST Exceptionalism</a></li>
                 </ul>
             </div>
-            <div class="team-member"><img src="Full Measure Leadership PHOTOS folder/brownell.jpg" alt="Team Member"></div>
-            <div class="leader-bio">
+        </div> <!-- Close leader-row for Jeff Utsch -->
+        
+        <div class="leader-row">
+            <div class="leader-photo">
+                <img src="Full Measure Leadership PHOTOS folder/brownell.jpg" alt="Christopher Brownell">
+            </div>
+                <div class="leader-bio">
                 <h3>Christopher Brownell</h3>
                 <p>Exceptional organizational leader with over 32 years of experience in Special Operations, the last 15 years as a Command Master Chief in the SEAL Teams. He served as the NSW Group 2 CMC with direct leadership oversight on all aspects of personnel management, training, and logistics for all the east coast SEAL Teams and supporting commands, over 2800 personnel. Last served as the J3 Senior Enlisted Advisor to the General with direct oversight of all SOF Operations Globally. An effective and practiced communicator able to speak and write persuasively across demographic, geographic and cross-functional divides while delivering critical insightful analysis. Easily develops relationships to achieve consensus with foreign and domestic military, government officials and civilian leaders. Vice Chairman of the SEAL Legacy Foundation, a 501C(3) non-profit dedicated to supporting the families of the wounded and fallen United States Navy SEALs, which has given over $35 Million to the NSW Community over the past 13 years. Brownell holds a Master’s Degree in Organizational Leadership, a BS in Organizational Leadership, and has an Active (DoD) TS/SCI Security Clearance.</p>
                 
@@ -468,9 +523,8 @@
                     <li><a href="https://www.youtube.com/watch?v=Efv7EgdWYsM&themeRefresh=1">The Unbreakable SEAL</a></li>
                 </ul>
             </div>
-        </div>
+        </div> <!-- Close leader-row for Christopher Brownell -->
     </section>
-    </div> <!-- Close container for team section -->
 
     <!-- Testimonials Section -->
     <section id="testimonials">
