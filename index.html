@@ -27,18 +27,9 @@
             text-align: center;
             padding: 100px 20px;
         }
-        .hero h1 {
-            font-size: 4rem;
-            font-weight: 700;
-            letter-spacing: 2px;
-            margin-bottom: 10px;
-            text-transform: uppercase;
-        }
-        .hero p {
-            font-size: 1.8rem;
-            font-weight: 400;
-            letter-spacing: 1px;
-            text-transform: uppercase;
+        .hero img {
+            max-width: 75%;
+            height: auto;
         }
 
         /* Keynote Single Hour Ribbon */
@@ -136,8 +127,7 @@
 
     <!-- Hero Header -->
     <header class="hero">
-        <h1>Full Measure</h1>
-        <p>Leadership and Development</p>
+        <img src="Full Measure Leadership PHOTOS folder/Full-Measure-Logo-1536x337.png" alt="Full Measure Leadership">
     </header>
 
     <!-- Keynote Training Offerings Ribbon -->
@@ -244,7 +234,7 @@
             padding: 15px;
         }
 
-        .leader-profile {
+        .leadership-profile {
   display: flex;
   align-items: flex-start;
   gap: 4px;
@@ -252,26 +242,26 @@
   margin: 0 auto 40px;
 }
 
-.leader-photo {
+.leadership-photo {
   width: 300px;
   height: auto;
   border-radius: 8px;
   flex-shrink: 0;
 }
 
-.leader-bio {
+.leadership-profile .leader-bio {
   flex: 1;
 }
 
 /* Stack vertically again on smaller screens/mobile */
 @media (max-width: 768px) {
-  .leader-profile {
+  .leadership-profile {
     flex-direction: column;
     align-items: center;
   }
 
-  .leader-photo {
-    width: 100%;
+  .leadership-photo {
+    width: 50%;
     max-width: 350px;
   }
 }
