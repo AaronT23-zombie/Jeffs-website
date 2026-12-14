@@ -1,6 +1,6 @@
- /* Base styles and clean modern typography */
+/* Base styles and clean modern typography */
         * {
-            box-sizing: border-box;
+            box-sizing: content-box;
             margin: 0;
             padding: 0;
         }
@@ -89,8 +89,9 @@
             flex-direction: column;
         }
         .team-member img {
-            width: 100%;
-            height: 100%;
+            width: auto;
+            max-width: 100%;
+            height: auto;
             object-fit: cover;
             background-color: #ccc; /* fallback placeholder color */
         }
@@ -114,7 +115,8 @@
             text-transform: uppercase;
             font-weight: 600;
         }
-:root {
+
+        :root {
             --primary-dark: #000000;
             --accent-blue: #003366;
             --bg-light: #cf2e2e;
@@ -139,7 +141,7 @@
         }
 
         section {
-            padding: 60px 0;
+            padding: 32px 0;
             border-bottom: 1px solid var(--border-color);
             background-color: var(--white);
         }
@@ -180,6 +182,69 @@
             border: 1px solid var(--border-color);
         }
 
+        .course-accordions {
+            margin-top: 30px;
+        }
+
+        .course-accordion {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            margin-bottom: 15px;
+            background: var(--white);
+        }
+
+        .course-accordion summary {
+            font-weight: bold;
+            padding: 15px;
+            cursor: pointer;
+        }
+
+        .course-accordion-content {
+            padding: 15px;
+        }
+
+        .leader-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 40px;
+}
+
+.leader-photo {
+    flex: 0 0 280px;
+    width: 280px;            /* Keeps width locked even if flex-direction switches to column */
+    max-width: 100%;         /* Prevents overflow on very small screens */
+    margin: 0 auto;          /* Centers the photo block when stacked vertically */
+}
+
+.leader-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;       /* Crops excess edges instead of stretching */
+    object-position: top;    /* Keeps heads/faces framed properly */
+}
+
+.leader-bio {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .leader-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .leader-photo {
+        flex: none;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
+
         .multimedia-links, .course-flyers {
             list-style: none;
             padding: 0;
@@ -203,7 +268,8 @@
         .multimedia-links li a:hover, .course-flyers li a:hover {
             opacity: 0.85;
         }
-        .course-accordions {
+
+        course-accordions {
             display: flex;
             flex-direction: column;
             gap: 12px;
@@ -222,7 +288,7 @@
             padding: 18px 20px;
             font-size: 1.05rem;
             font-weight: bold;
-            color: var(--primary-dark);
+            color: var(--white);
             background-color: #003366;
             cursor: pointer;
             display: flex;
@@ -254,6 +320,7 @@
             background-color: var(--white);
             color: var(--text-color);
         }
+
         /* Testimonials */
         blockquote {
             font-style: italic;
@@ -308,6 +375,7 @@
         .contact-section a:hover {
             text-decoration: underline;
         }
+
         /* Testimonials */
         blockquote {
             font-style: italic;
